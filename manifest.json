@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Network HAR Exporter",
+  "version": "1.1",
+  "description": "Captures all network requests and exports them as a HAR file.",
+  "permissions": [
+    "webRequest",
+    "storage",
+    "downloads"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Network HAR Exporter"
+  }
+}
