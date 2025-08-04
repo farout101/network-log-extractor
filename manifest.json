@@ -3,14 +3,8 @@
   "name": "Network HAR Exporter",
   "version": "1.1",
   "description": "Captures all network requests and exports them as a HAR file.",
-  "permissions": [
-    "webRequest",
-    "storage",
-    "downloads"
-  ],
-  "host_permissions": [
-    "<all_urls>"
-  ],
+  "permissions": ["webRequest", "storage", "downloads", "alarms"],
+  "host_permissions": ["<all_urls>"],
   "background": {
     "service_worker": "background.js"
   },
